@@ -46,6 +46,11 @@
       font: inherit;
     }
 
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
     .contenedor {
       width: min(1120px, calc(100% - 40px));
       margin: 0 auto;
@@ -279,30 +284,37 @@
       font-weight: 800;
     }
 
+    /* Imagen de la portada (mecanico.jpg) */
     .imagen-taller {
       position: relative;
       min-height: 350px;
       overflow: hidden;
       border: 1px solid rgba(255,255,255,.18);
       border-radius: 24px;
-      background:
-        linear-gradient(160deg, rgba(14,32,45,.12), rgba(14,32,45,.75)),
-        linear-gradient(135deg, #496474, #203b4b 52%, #e17a3b);
+      background: #203b4b;
       box-shadow: 0 25px 60px rgba(0,0,0,.22);
+    }
+
+    .imagen-taller img {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
     }
 
     .imagen-taller::before {
       position: absolute;
-      inset: 18% 12% 0;
-      content: "🚘";
-      display: grid;
-      place-items: center;
-      font-size: clamp(6rem, 15vw, 11rem);
-      filter: drop-shadow(0 16px 12px rgba(0,0,0,.25));
+      inset: 0;
+      z-index: 1;
+      content: "";
+      background: linear-gradient(160deg, rgba(14,32,45,.05), rgba(14,32,45,.7));
     }
 
     .cartel-taller {
       position: absolute;
+      z-index: 2;
       right: 18px;
       bottom: 18px;
       left: 18px;
@@ -364,6 +376,21 @@
       font-size: 1.5rem;
     }
 
+    /* Foto dentro de una tarjeta de servicio (aceite.jpg, diagnosis.jpg) */
+    .foto-servicio {
+      height: 150px;
+      margin: -25px -25px 18px;
+      overflow: hidden;
+      border-radius: var(--radio) var(--radio) 0 0;
+      background: #dfe6ea;
+    }
+
+    .foto-servicio img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
     .tarjeta-servicio h3 {
       margin-bottom: 7px;
       font-size: 1.1rem;
@@ -395,6 +422,21 @@
 
     .bloque-ventajas p {
       color: #d5e0e6;
+    }
+
+    /* Foto de "Por qué elegirnos" (coche.jpg) */
+    .foto-ventajas {
+      margin-top: 24px;
+      overflow: hidden;
+      border-radius: 14px;
+      aspect-ratio: 16 / 10;
+      background: #19374b;
+    }
+
+    .foto-ventajas img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
     }
 
     .lista-ventajas {
@@ -787,7 +829,9 @@
           </div>
         </div>
 
-        <div class="imagen-taller" role="img" aria-label="Ilustración decorativa de un coche en el taller">
+        <!-- IMAGEN 1: portada -->
+        <div class="imagen-taller">
+          <img src="mecanico.jpg" alt="Mecánico revisando el motor de un coche con una linterna">
           <div class="cartel-taller">
             <strong>Estamos aquí para ayudarte</strong>
             <span>Revisamos cada detalle de tu vehículo.</span>
@@ -806,8 +850,11 @@
         </p>
 
         <div class="rejilla-servicios">
+          <!-- IMAGEN 2: aceite -->
           <article class="tarjeta-servicio">
-            <div class="icono-servicio" aria-hidden="true">🛢️</div>
+            <div class="foto-servicio">
+              <img src="aceite.jpg" alt="Cambio de aceite del motor" loading="lazy">
+            </div>
             <h3>Cambio de aceite</h3>
             <p>Mantenimiento esencial para proteger el motor y alargar su vida.</p>
           </article>
@@ -836,8 +883,11 @@
             <p>Revisión del sistema para que viajes cómodo todo el año.</p>
           </article>
 
+          <!-- IMAGEN 3: diagnosis -->
           <article class="tarjeta-servicio">
-            <div class="icono-servicio" aria-hidden="true">💻</div>
+            <div class="foto-servicio">
+              <img src="diagnosis.jpg" alt="Dos mecánicos haciendo una diagnosis con un portátil" loading="lazy">
+            </div>
             <h3>Diagnosis</h3>
             <p>Identificamos avisos y posibles fallos con equipo de diagnosis.</p>
           </article>
@@ -854,6 +904,11 @@
             Queremos que entiendas qué necesita tu coche y por qué. Te atendemos
             de forma cercana desde la primera consulta.
           </p>
+
+          <!-- IMAGEN 4: coche -->
+          <div class="foto-ventajas">
+            <img src="coche.jpg" alt="Coche gris circulando por la ciudad" loading="lazy">
+          </div>
         </div>
 
         <div class="lista-ventajas">

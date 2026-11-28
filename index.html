@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -98,29 +97,30 @@
       box-shadow: 0 10px 24px rgba(242, 123, 53, .28);
     }
 
-    /* Corrección de los botones de llamada */
-    .boton-llamada {
-      color: #ffffff !important;
-      -webkit-text-fill-color: #ffffff;
+    /* Mantiene visible el texto de los botones de llamada en todos sus estados */
+    a.boton-llamada,
+    a.boton-llamada:link,
+    a.boton-llamada:visited,
+    a.boton-llamada:hover,
+    a.boton-llamada:focus,
+    a.boton-llamada:active {
+      color: #fff !important;
+      -webkit-text-fill-color: #fff;
+      text-decoration: none;
       opacity: 1 !important;
       visibility: visible !important;
-      position: relative;
-      isolation: isolate;
-      transform: none;
-      text-decoration: none;
     }
 
-    .boton-llamada span {
+    a.boton-llamada span {
       display: inline-block;
-      color: #ffffff !important;
-      -webkit-text-fill-color: #ffffff;
+      color: #fff !important;
+      -webkit-text-fill-color: #fff;
       opacity: 1 !important;
       visibility: visible !important;
     }
 
     @media (hover: none) {
-      .boton-llamada:hover {
-        transform: none;
+      a.boton-llamada:hover {
         background: var(--naranja);
         box-shadow: none;
       }
@@ -800,7 +800,6 @@
         </p>
 
         <div class="rejilla-servicios">
-
           <article class="tarjeta-servicio">
             <div class="foto-servicio">
               <img src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/5aa7c0c72ff5fea064af80ea88eac6e7c30b38d6/cambio-aceite-filtro.jpg" alt="Cambio de aceite del motor" loading="lazy">
@@ -848,7 +847,6 @@
             <h3>Diagnosis</h3>
             <p>Identificamos avisos y posibles fallos con equipo de diagnosis.</p>
           </article>
-
         </div>
       </div>
     </section>

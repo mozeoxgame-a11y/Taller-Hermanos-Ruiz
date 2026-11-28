@@ -98,6 +98,34 @@
       box-shadow: 0 10px 24px rgba(242, 123, 53, .28);
     }
 
+    /* Corrección de los botones de llamada */
+    .boton-llamada {
+      color: #ffffff !important;
+      -webkit-text-fill-color: #ffffff;
+      opacity: 1 !important;
+      visibility: visible !important;
+      position: relative;
+      isolation: isolate;
+      transform: none;
+      text-decoration: none;
+    }
+
+    .boton-llamada span {
+      display: inline-block;
+      color: #ffffff !important;
+      -webkit-text-fill-color: #ffffff;
+      opacity: 1 !important;
+      visibility: visible !important;
+    }
+
+    @media (hover: none) {
+      .boton-llamada:hover {
+        transform: none;
+        background: var(--naranja);
+        box-shadow: none;
+      }
+    }
+
     .boton:focus-visible,
     a:focus-visible,
     input:focus-visible,
@@ -722,7 +750,9 @@
         <a href="#servicios">Servicios</a>
         <a href="#nosotros">Nosotros</a>
         <a href="#contacto">Contacto</a>
-        <a class="boton" href="tel:+34600123456">Llámanos</a>
+        <a class="boton boton-llamada" href="tel:+34600123456">
+          <span>Llámanos</span>
+        </a>
       </div>
     </div>
   </nav>
@@ -739,7 +769,9 @@
           </p>
 
           <div class="acciones-portada">
-            <a class="boton" href="tel:+34600123456">Llamar ahora</a>
+            <a class="boton boton-llamada" href="tel:+34600123456">
+              <span>Llamar ahora</span>
+            </a>
             <a class="boton boton-secundario"
                href="https://wa.me/34600123456?text=Hola%2C%20quiero%20pedir%20cita%20para%20mi%20coche"
                target="_blank" rel="noopener noreferrer">

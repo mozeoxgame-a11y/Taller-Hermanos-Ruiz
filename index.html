@@ -157,14 +157,10 @@
     }
 
     .marca-icono {
-      display: grid;
       width: 43px;
       height: 43px;
-      place-items: center;
-      border-radius: 12px;
-      background: var(--azul);
-      color: var(--blanco);
-      font-size: 1.35rem;
+      object-fit: contain;
+      border-radius: 8px;
     }
 
     .marca small {
@@ -603,6 +599,16 @@
 
     .redes a:hover { color: #ff9a5c; }
 
+    .enlace-maps {
+      color: #ff9a5c;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .enlace-maps:hover {
+      color: #fff;
+    }
+
     @media (max-width: 820px) {
       .enlaces-nav { gap: 13px; }
 
@@ -704,7 +710,11 @@
   <nav class="navegacion" aria-label="Navegación principal">
     <div class="contenedor nav-interior">
       <a class="marca" href="#inicio" aria-label="Taller Hermanos Ruiz, inicio">
-        <span class="marca-icono" aria-hidden="true">🔧</span>
+        <img
+          class="marca-icono"
+          src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/5a5dd454fd6e8e4a9568708d37cd10f8aceb849c/file_0000000030c08210a40ca4fd1ebf380e.png"
+          alt="Logo Taller Hermanos Ruiz"
+        >
         <span>Taller Hermanos Ruiz<small>Mecánica de confianza</small></span>
       </a>
 
@@ -801,7 +811,7 @@
 
           <article class="tarjeta-servicio">
             <div class="foto-servicio">
-              <img src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/5aa7c0c72ff5fea064af80ea88eac6e7c30b38d6/DSC3077.jpg" alt="Dos mecánicos haciendo una diagnosis con un portátil" loading="lazy">
+              <img src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/20fa2fbd1a7987a31089c31abb343ac0d7819b9e/iStock-484184278.jpg" alt="Equipo de diagnosis para detectar fallos del vehículo" loading="lazy">
             </div>
             <h3>Diagnosis</h3>
             <p>Identificamos avisos y posibles fallos con equipo de diagnosis.</p>
@@ -970,7 +980,18 @@
   <footer>
     <div class="contenedor pie-interior">
       <span>© 2025 Taller Hermanos Ruiz · Sevilla</span>
-      <span>📞 <a href="tel:+34600123456">+34 600 123 456</a> · Av. de Andalucía, 24</span>
+
+      <span>
+        📞 <a href="tel:+34600123456">+34 600 123 456</a>
+        · Av. de Andalucía, 24
+        · <a
+            class="enlace-maps"
+            href="https://www.google.com/maps/search/?api=1&query=Madrid+Centro"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Pincha aquí para ver la ubicación</a>
+      </span>
+
       <div class="redes" aria-label="Redes sociales">
         <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
         <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>

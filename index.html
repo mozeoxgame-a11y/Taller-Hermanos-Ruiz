@@ -96,6 +96,29 @@
       box-shadow: 0 10px 24px rgba(242, 123, 53, .28);
     }
 
+    /* Conserva visible el texto de los enlaces telefónicos en todos sus estados */
+    a.boton-llamada,
+    a.boton-llamada:link,
+    a.boton-llamada:visited,
+    a.boton-llamada:hover,
+    a.boton-llamada:focus,
+    a.boton-llamada:focus-visible,
+    a.boton-llamada:active {
+      color: #fff !important;
+      -webkit-text-fill-color: #fff !important;
+      text-decoration: none !important;
+      opacity: 1 !important;
+      visibility: visible !important;
+    }
+
+    a.boton-llamada span {
+      display: inline-block !important;
+      color: #fff !important;
+      -webkit-text-fill-color: #fff !important;
+      opacity: 1 !important;
+      visibility: visible !important;
+    }
+
     .boton:focus-visible,
     a:focus-visible,
     input:focus-visible,
@@ -181,6 +204,14 @@
 
     .enlaces-nav a:hover { color: var(--naranja-oscuro); }
     .enlaces-nav .boton { color: var(--blanco); }
+
+    /* Evita que el color hover de la navegación oculte el texto de "Llámanos" */
+    .enlaces-nav a.boton-llamada:hover,
+    .enlaces-nav a.boton-llamada:focus,
+    .enlaces-nav a.boton-llamada:active {
+      color: #fff !important;
+      -webkit-text-fill-color: #fff !important;
+    }
 
     .portada {
       position: relative;
@@ -671,6 +702,23 @@
       .pie-interior {
         flex-direction: column;
         text-align: center;
+      }
+    }
+
+    /* Evita que el estado de toque deje el texto oculto en móviles */
+    @media (hover: none) {
+      a.boton-llamada:hover,
+      a.boton-llamada:active {
+        color: #fff !important;
+        -webkit-text-fill-color: #fff !important;
+        background: var(--naranja);
+        box-shadow: none;
+      }
+
+      a.boton-llamada:hover span,
+      a.boton-llamada:active span {
+        color: #fff !important;
+        -webkit-text-fill-color: #fff !important;
       }
     }
 

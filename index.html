@@ -3,13 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Mecánico Hermanos Ruiz en Sevilla. Mantenimiento, reparación y diagnosis para tu coche.">
+  <meta name="description" content="Taller Hermanos Ruiz en Sevilla. Mantenimiento, reparación y diagnosis para tu coche.">
   <meta name="theme-color" content="#102536">
-  <title>Mecánico Hermanos Ruiz | Tu coche en buenas manos</title>
+  <title>Taller Hermanos Ruiz | Tu coche en buenas manos</title>
 
   <link rel="manifest" href="./manifest.json">
   <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/69e018543b46b08115184f117f2dd5a153a8c67d/file_00000000c0a481f49ba852468189fc26.png">
-  <link rel="shortcut icon" type="image/png" href="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/69e018543b46b08115184f117f2dd5a153a8c67d/file_00000000c0a481f49ba852468189fc26.png">
   <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/69e018543b46b08115184f117f2dd5a153a8c67d/file_00000000c0a481f49ba852468189fc26.png">
 
   <style>
@@ -124,22 +123,28 @@
       visibility: visible !important;
     }
 
+    .boton-whatsapp,
+    .boton-whatsapp:link,
+    .boton-whatsapp:visited {
+      background: #168a4a;
+      color: #fff !important;
+      -webkit-text-fill-color: #fff !important;
+    }
+
+    .boton-whatsapp:hover,
+    .boton-whatsapp:focus,
+    .boton-whatsapp:active {
+      background: #116f3b;
+      color: #fff !important;
+      -webkit-text-fill-color: #fff !important;
+    }
+
     .boton:focus-visible,
     a:focus-visible,
     input:focus-visible,
     textarea:focus-visible {
       outline: 3px solid #ffb184;
       outline-offset: 3px;
-    }
-
-    .boton-secundario {
-      border: 1px solid rgba(255,255,255,.55);
-      background: transparent;
-      color: var(--blanco);
-    }
-
-    .boton-secundario:hover {
-      background: rgba(255,255,255,.12);
     }
 
     .barra-superior {
@@ -201,21 +206,14 @@
     .enlaces-nav {
       display: flex;
       align-items: center;
-      gap: 25px;
+      gap: 18px;
       color: #405461;
       font-size: .92rem;
       font-weight: 700;
     }
 
-    .enlaces-nav a:hover { color: var(--naranja-oscuro); }
+    .enlaces-nav a:not(.boton):hover { color: var(--naranja-oscuro); }
     .enlaces-nav .boton { color: var(--blanco); }
-
-    .enlaces-nav a.boton-llamada:hover,
-    .enlaces-nav a.boton-llamada:focus,
-    .enlaces-nav a.boton-llamada:active {
-      color: #fff !important;
-      -webkit-text-fill-color: #fff !important;
-    }
 
     .portada {
       position: relative;
@@ -262,6 +260,8 @@
       padding: 75px 0;
     }
 
+    .portada .etiqueta { color: #ff9a5c; }
+
     .portada h1 {
       max-width: 690px;
       margin-bottom: 18px;
@@ -274,15 +274,8 @@
 
     .portada p {
       max-width: 510px;
-      margin-bottom: 28px;
       color: #d5e0e6;
       font-size: 1.12rem;
-    }
-
-    .acciones-portada {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
     }
 
     .imagen-taller {
@@ -335,9 +328,10 @@
     }
 
     section { padding: 82px 0; }
-    .servicios { background: var(--gris-claro); }
+    .servicios, .opiniones { background: var(--gris-claro); }
 
-    .rejilla-servicios {
+    .rejilla-servicios,
+    .rejilla-opiniones {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 18px;
@@ -444,14 +438,6 @@
     .ventaja p {
       color: var(--gris);
       font-size: .93rem;
-    }
-
-    .opiniones { background: var(--gris-claro); }
-
-    .rejilla-opiniones {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
     }
 
     .tarjeta-opinion {
@@ -632,8 +618,10 @@
     .enlace-maps:hover { color: #fff; }
 
     @media (max-width: 820px) {
-      .enlaces-nav { gap: 13px; }
+      .nav-interior { gap: 12px; }
+      .enlaces-nav { gap: 8px; }
       .enlaces-nav a:not(.boton) { display: none; }
+      .enlaces-nav .boton { padding: 10px 12px; font-size: .84rem; }
 
       .portada-interior {
         grid-template-columns: 1fr;
@@ -655,33 +643,19 @@
 
     @media (max-width: 600px) {
       .contenedor { width: min(100% - 30px, 1120px); }
-
-      .barra-superior .contenedor {
-        justify-content: center;
-        text-align: center;
-      }
-
+      .barra-superior .contenedor { justify-content: center; text-align: center; }
       .barra-superior .contenedor span:last-child { display: none; }
-
       .nav-interior { min-height: 68px; }
-
-      .enlaces-nav .boton {
-        min-height: 42px;
-        padding: 9px 12px;
-        font-size: .85rem;
-      }
+      .marca { gap: 7px; font-size: .86rem; }
+      .marca-icono { width: 36px; height: 36px; }
+      .marca small { font-size: .56rem; }
+      .enlaces-nav { gap: 6px; }
+      .enlaces-nav .boton { min-height: 40px; padding: 8px 9px; font-size: .75rem; }
 
       .portada { min-height: auto; }
-
       .portada-interior { padding: 65px 0 55px; }
-
       .portada h1 { font-size: clamp(2.6rem, 12vw, 4rem); }
-
       .portada p { font-size: 1rem; }
-
-      .acciones-portada { display: grid; }
-
-      .acciones-portada .boton { width: 100%; }
 
       section { padding: 62px 0; }
 
@@ -707,6 +681,12 @@
         flex-direction: column;
         text-align: center;
       }
+    }
+
+    @media (max-width: 380px) {
+      .marca small { display: none; }
+      .marca { font-size: .78rem; }
+      .enlaces-nav .boton { padding: 8px 7px; font-size: .7rem; }
     }
 
     @media (hover: none) {
@@ -746,13 +726,13 @@
 
   <nav class="navegacion" aria-label="Navegación principal">
     <div class="contenedor nav-interior">
-      <a class="marca" href="#inicio" aria-label="Mecánico Hermanos Ruiz, inicio">
+      <a class="marca" href="#inicio" aria-label="Hermanos Ruiz, inicio">
         <img
           class="marca-icono"
           src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/e142b4b954627bdf9f04e87027ac6157e6f292bb/file_00000000d49881f4b86f6cf752436bb6.png"
-          alt="Logo Mecánico Hermanos Ruiz"
+          alt="Logo Taller Hermanos Ruiz"
         >
-        <span>Mecánico Hermanos Ruiz<small>Mecánica de confianza</small></span>
+        <span>Hermanos Ruiz<small>Mecánica de confianza</small></span>
       </a>
 
       <div class="enlaces-nav">
@@ -762,6 +742,13 @@
         <a class="boton boton-llamada" href="tel:+34600123456">
           <span>Llámanos</span>
         </a>
+        <a
+          class="boton boton-whatsapp"
+          href="https://wa.me/34600123456?text=Hola%2C%20quiero%20pedir%20cita%20para%20mi%20coche"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Escríbenos por WhatsApp"
+        >WhatsApp</a>
       </div>
     </div>
   </nav>
@@ -776,20 +763,6 @@
             Mantenimiento y reparaciones con atención cercana, explicaciones claras
             y soluciones pensadas para que vuelvas a la carretera con tranquilidad.
           </p>
-
-          <div class="acciones-portada">
-            <a class="boton boton-llamada" href="tel:+34600123456">
-              <span>Llamar ahora</span>
-            </a>
-            <a
-              class="boton boton-secundario"
-              href="https://wa.me/34600123456?text=Hola%2C%20quiero%20pedir%20cita%20para%20mi%20coche"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Pedir cita por WhatsApp
-            </a>
-          </div>
         </div>
 
         <div class="imagen-taller">
@@ -902,14 +875,7 @@
             <span class="check" aria-hidden="true">✓</span>
             <div>
               <h3>Garantía en reparaciones</h3>
-              <p>Trabajamos con atención al detalle y garantía en nuestros trabajos.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="opiniones" id="opiniones">
+              <p>Trabajamos con atención class="opiniones" id="opiniones">
       <div class="contenedor">
         <span class="etiqueta">La opinión de nuestros clientes</span>
         <h2 class="titulo-seccion">Un trato que se nota</h2>
@@ -1015,17 +981,12 @@
 
               <div class="campo campo-completo">
                 <label for="mensaje">Mensaje</label>
-                <textarea
-                  id="mensaje"
-                  name="mensaje"
-                  placeholder="¿En qué podemos ayudarte?"
-                  required
-                ></textarea>
+                <textarea id="mensaje" name="mensaje" placeholder="¿En qué podemos ayudarte?" required></textarea>
               </div>
             </div>
 
             <button class="boton" type="submit">Enviar consulta</button>
-            <p class="nota-formulario" id="estado-formulario">
+            <p class="nota-formulario" id="estado-formulario" aria-live="polite">
               Usaremos tus datos únicamente para responder a tu consulta.
             </p>
           </form>
@@ -1036,7 +997,7 @@
 
   <footer>
     <div class="contenedor pie-interior">
-      <span>© 2025 Mecánico Hermanos Ruiz · Sevilla</span>
+      <span>© 2025 Hermanos Ruiz · Sevilla</span>
 
       <span>
         📞 <a href="tel:+34600123456">+34 600 123 456</a>
@@ -1096,8 +1057,7 @@
         estado.textContent = "Consulta enviada correctamente.";
       } catch (error) {
         console.error("Error al enviar el formulario:", error);
-        estado.textContent =
-          "No se pudo enviar la consulta. Inténtalo de nuevo.";
+        estado.textContent = "No se pudo enviar la consulta. Inténtalo de nuevo.";
       } finally {
         boton.disabled = false;
         boton.textContent = "Enviar consulta";

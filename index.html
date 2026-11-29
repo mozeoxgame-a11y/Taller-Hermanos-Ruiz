@@ -5,10 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Taller Hermanos Ruiz en Sevilla. Mantenimiento, reparación y diagnosis para tu coche.">
   <meta name="theme-color" content="#102536">
-  <title>Taller Hermanos Ruiz | Tu coche en buenas manos</title>
+  <title>Hermanos Ruiz | Tu coche en buenas manos</title>
 
   <link rel="manifest" href="./manifest.json">
   <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/69e018543b46b08115184f117f2dd5a153a8c67d/file_00000000c0a481f49ba852468189fc26.png">
+  <link rel="shortcut icon" type="image/png" href="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/69e018543b46b08115184f117f2dd5a153a8c67d/file_00000000c0a481f49ba852468189fc26.png">
   <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/69e018543b46b08115184f117f2dd5a153a8c67d/file_00000000c0a481f49ba852468189fc26.png">
 
   <style>
@@ -123,10 +124,11 @@
       visibility: visible !important;
     }
 
+    /* WhatsApp gris, a juego con la llave inglesa del logo */
     .boton-whatsapp,
     .boton-whatsapp:link,
     .boton-whatsapp:visited {
-      background: #168a4a;
+      background: var(--gris);
       color: #fff !important;
       -webkit-text-fill-color: #fff !important;
     }
@@ -134,7 +136,7 @@
     .boton-whatsapp:hover,
     .boton-whatsapp:focus,
     .boton-whatsapp:active {
-      background: #116f3b;
+      background: #4f5c65;
       color: #fff !important;
       -webkit-text-fill-color: #fff !important;
     }
@@ -328,7 +330,11 @@
     }
 
     section { padding: 82px 0; }
-    .servicios, .opiniones { background: var(--gris-claro); }
+
+    .servicios,
+    .opiniones {
+      background: var(--gris-claro);
+    }
 
     .rejilla-servicios,
     .rejilla-opiniones {
@@ -621,7 +627,10 @@
       .nav-interior { gap: 12px; }
       .enlaces-nav { gap: 8px; }
       .enlaces-nav a:not(.boton) { display: none; }
-      .enlaces-nav .boton { padding: 10px 12px; font-size: .84rem; }
+      .enlaces-nav .boton {
+        padding: 10px 12px;
+        font-size: .84rem;
+      }
 
       .portada-interior {
         grid-template-columns: 1fr;
@@ -643,14 +652,25 @@
 
     @media (max-width: 600px) {
       .contenedor { width: min(100% - 30px, 1120px); }
-      .barra-superior .contenedor { justify-content: center; text-align: center; }
+
+      .barra-superior .contenedor {
+        justify-content: center;
+        text-align: center;
+      }
+
       .barra-superior .contenedor span:last-child { display: none; }
+
       .nav-interior { min-height: 68px; }
       .marca { gap: 7px; font-size: .86rem; }
       .marca-icono { width: 36px; height: 36px; }
       .marca small { font-size: .56rem; }
       .enlaces-nav { gap: 6px; }
-      .enlaces-nav .boton { min-height: 40px; padding: 8px 9px; font-size: .75rem; }
+
+      .enlaces-nav .boton {
+        min-height: 40px;
+        padding: 8px 9px;
+        font-size: .75rem;
+      }
 
       .portada { min-height: auto; }
       .portada-interior { padding: 65px 0 55px; }
@@ -686,7 +706,11 @@
     @media (max-width: 380px) {
       .marca small { display: none; }
       .marca { font-size: .78rem; }
-      .enlaces-nav .boton { padding: 8px 7px; font-size: .7rem; }
+
+      .enlaces-nav .boton {
+        padding: 8px 7px;
+        font-size: .7rem;
+      }
     }
 
     @media (hover: none) {
@@ -702,6 +726,14 @@
       a.boton-llamada:active span {
         color: #fff !important;
         -webkit-text-fill-color: #fff !important;
+      }
+
+      .boton-whatsapp:hover,
+      .boton-whatsapp:active {
+        background: var(--gris);
+        color: #fff !important;
+        -webkit-text-fill-color: #fff !important;
+        box-shadow: none;
       }
     }
 
@@ -739,9 +771,11 @@
         <a href="#servicios">Servicios</a>
         <a href="#nosotros">Nosotros</a>
         <a href="#contacto">Contacto</a>
+
         <a class="boton boton-llamada" href="tel:+34600123456">
           <span>Llámanos</span>
         </a>
+
         <a
           class="boton boton-whatsapp"
           href="https://wa.me/34600123456?text=Hola%2C%20quiero%20pedir%20cita%20para%20mi%20coche"
@@ -875,15 +909,17 @@
             <span class="check" aria-hidden="true">✓</span>
             <div>
               <h3>Garantía en reparaciones</h3>
-              <p>Trabajamos con atención class="opiniones" id="opiniones">
+              <p>Trabajamos con atención al detalle y garantía en nuestros trabajos.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="opiniones" id="opiniones">
       <div class="contenedor">
         <span class="etiqueta">La opinión de nuestros clientes</span>
-        <h2 class="titulo-seccion">Un trato que se nota</h2>
-        <p class="intro-seccion">
-          Ejemplos de opiniones para mostrar el estilo de esta sección.
-        </p>
-
-        <div class="rejilla-opiniones">
+        <h2 class="titulo-se"> se nota</h2">
           <article class="tarjeta-opinion">
             <div class="estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
             <blockquote>

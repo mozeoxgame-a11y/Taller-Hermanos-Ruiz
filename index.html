@@ -124,11 +124,11 @@
       visibility: visible !important;
     }
 
-    /* WhatsApp gris, a juego con la llave inglesa del logo */
+    /* WhatsApp azul oscuro, igual que el azul principal de la web */
     .boton-whatsapp,
     .boton-whatsapp:link,
     .boton-whatsapp:visited {
-      background: var(--gris);
+      background: var(--azul);
       color: #fff !important;
       -webkit-text-fill-color: #fff !important;
     }
@@ -136,7 +136,7 @@
     .boton-whatsapp:hover,
     .boton-whatsapp:focus,
     .boton-whatsapp:active {
-      background: #4f5c65;
+      background: #0b1c29;
       color: #fff !important;
       -webkit-text-fill-color: #fff !important;
     }
@@ -627,6 +627,7 @@
       .nav-interior { gap: 12px; }
       .enlaces-nav { gap: 8px; }
       .enlaces-nav a:not(.boton) { display: none; }
+
       .enlaces-nav .boton {
         padding: 10px 12px;
         font-size: .84rem;
@@ -730,7 +731,7 @@
 
       .boton-whatsapp:hover,
       .boton-whatsapp:active {
-        background: var(--gris);
+        background: var(--azul);
         color: #fff !important;
         -webkit-text-fill-color: #fff !important;
         box-shadow: none;
@@ -919,7 +920,12 @@
     <section class="opiniones" id="opiniones">
       <div class="contenedor">
         <span class="etiqueta">La opinión de nuestros clientes</span>
-        <h2 class="titulo-se"> se nota</h2">
+        <h2 class="titulo-seccion">Un trato que se nota</h2>
+        <p class="intro-seccion">
+          Ejemplos de opiniones para mostrar el estilo de esta sección.
+        </p>
+
+        <div class="rejilla-opiniones">
           <article class="tarjeta-opinion">
             <div class="estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
             <blockquote>
@@ -1067,20 +1073,7 @@
     const formulario = document.getElementById("formulario-contacto");
     const estado = document.getElementById("estado-formulario");
 
-    formulario.addEventListener("submit", async function (evento) {
-      evento.preventDefault();
-
-      const boton = this.querySelector('button[type="submit"]');
-      boton.disabled = true;
-      boton.textContent = "Enviando...";
-      estado.textContent = "Enviando tu consulta...";
-
-      try {
-        await emailjs.send(
-          EMAILJS_SERVICE_ID,
-          EMAILJS_TEMPLATE_ID,
-          {
-            to_email: "mozeox.game@gmail.com",
+   zeox.game@gmail.com",
             nombre: document.getElementById("nombre").value,
             telefono: document.getElementById("telefono").value,
             email: document.getElementById("email").value,

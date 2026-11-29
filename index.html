@@ -9,7 +9,6 @@
   <style>
     :root {
       --azul: #102536;
-      --azul-claro: #19374b;
       --naranja: #f27b35;
       --naranja-oscuro: #d96120;
       --gris: #667580;
@@ -40,11 +39,7 @@
       text-decoration: none;
     }
 
-    button,
-    input,
-    textarea {
-      font: inherit;
-    }
+    button, input, textarea { font: inherit; }
 
     img {
       display: block;
@@ -115,26 +110,8 @@
     }
 
     a.boton-llamada span {
-      display: inline-block;
       color: #fff !important;
       -webkit-text-fill-color: #fff;
-      opacity: 1 !important;
-      visibility: visible !important;
-    }
-
-    @media (hover: none) {
-      a.boton-llamada:hover {
-        background: var(--naranja);
-        box-shadow: none;
-      }
-    }
-
-    .boton:focus-visible,
-    a:focus-visible,
-    input:focus-visible,
-    textarea:focus-visible {
-      outline: 3px solid #ffb184;
-      outline-offset: 3px;
     }
 
     .boton-secundario {
@@ -143,8 +120,14 @@
       color: var(--blanco);
     }
 
-    .boton-secundario:hover {
-      background: rgba(255,255,255,.12);
+    .boton-secundario:hover { background: rgba(255,255,255,.12); }
+
+    .boton:focus-visible,
+    a:focus-visible,
+    input:focus-visible,
+    textarea:focus-visible {
+      outline: 3px solid #ffb184;
+      outline-offset: 3px;
     }
 
     .barra-superior {
@@ -212,10 +195,7 @@
       font-weight: 700;
     }
 
-    .enlaces-nav a:hover {
-      color: var(--naranja-oscuro);
-    }
-
+    .enlaces-nav a:hover { color: var(--naranja-oscuro); }
     .enlaces-nav .boton { color: var(--blanco); }
 
     .portada {
@@ -337,7 +317,6 @@
     }
 
     section { padding: 82px 0; }
-
     .servicios { background: var(--gris-claro); }
 
     .rejilla-servicios {
@@ -400,7 +379,6 @@
     }
 
     .bloque-ventajas .etiqueta { color: #ff9a5c; }
-
     .bloque-ventajas p { color: #d5e0e6; }
 
     .foto-ventajas {
@@ -538,10 +516,7 @@
       font-size: 1rem;
     }
 
-    .dato p,
-    .dato a {
-      color: #e0e8ed;
-    }
+    .dato p, .dato a { color: #e0e8ed; }
 
     .formulario {
       padding: 28px;
@@ -631,13 +606,10 @@
       text-underline-offset: 4px;
     }
 
-    .enlace-maps:hover {
-      color: #fff;
-    }
+    .enlace-maps:hover { color: #fff; }
 
     @media (max-width: 820px) {
       .enlaces-nav { gap: 13px; }
-
       .enlaces-nav a:not(.boton) { display: none; }
 
       .portada-interior {
@@ -659,9 +631,7 @@
     }
 
     @media (max-width: 600px) {
-      .contenedor {
-        width: min(100% - 30px, 1120px);
-      }
+      .contenedor { width: min(100% - 30px, 1120px); }
 
       .barra-superior .contenedor {
         justify-content: center;
@@ -1007,16 +977,7 @@
             </div>
           </div>
 
-          <form
-            class="formulario"
-            action="https://formsubmit.co/mariosotortiz@gmail.com"
-            method="POST"
-          >
-            <input type="hidden" name="_subject" value="Nueva consulta — Taller Hermanos Ruiz">
-            <input type="hidden" name="_template" value="table">
-            <input type="hidden" name="_captcha" value="false">
-            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-
+          <form class="formulario" id="formulario-contacto">
             <h3>Cuéntanos qué necesitas</h3>
             <p>Déjanos tus datos y nos pondremos en contacto contigo.</p>
 
@@ -1077,7 +1038,7 @@
 
             <button class="boton" type="submit">Enviar consulta</button>
             <p class="nota-formulario">
-              Usaremos tus datos únicamente para responder a tu consulta.
+              Se abrirá Gmail con tu consulta preparada para que puedas enviarla.
             </p>
           </form>
         </div>
@@ -1106,5 +1067,43 @@
       </div>
     </div>
   </footer>
+
+  <script>
+    document
+      .getElementById("formulario-contacto")
+      .addEventListener("submit", function (evento) {
+        evento.preventDefault();
+
+        const datos = new FormData(this);
+
+        const nombre = datos.get("nombre");
+        const telefono = datos.get("telefono");
+        const email = datos.get("email");
+        const coche = datos.get("coche") || "No indicado";
+        const mensaje = datos.get("mensaje");
+
+        const asunto = "Nueva consulta - Taller Hermanos Ruiz";
+        const cuerpo = [
+          "Nueva consulta desde la pagina web:",
+          "",
+          "Nombre: " + nombre,
+          "Telefono: " + telefono,
+          "Correo del cliente: " + email,
+          "Modelo del coche: " + coche,
+          "",
+          "Mensaje:",
+          mensaje
+        ].join("\n");
+
+        const url = new URL("https://mail.google.com/mail/");
+        url.searchParams.set("view", "cm");
+        url.searchParams.set("fs", "1");
+        url.searchParams.set("to", "mariosotortiz@gmail.com");
+        url.searchParams.set("su", asunto);
+        url.searchParams.set("body", cuerpo);
+
+        window.location.href = url.toString();
+      });
+  </script>
 </body>
 </html>

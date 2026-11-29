@@ -1,0 +1,17 @@
+{
+  "name": "Mecánico Hermanos Ruiz",
+  "short_name": "Mecánico Ruiz",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#102536",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/69e018543b46b08115184f117f2dd5a153a8c67d/file_00000000c0a481f49ba852468189fc26.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

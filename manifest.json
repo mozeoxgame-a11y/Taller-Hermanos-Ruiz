@@ -1,6 +1,6 @@
 {
-  "name": "Mecánico Hermanos Ruiz",
-  "short_name": "Mecánico Ruiz",
+  "name": "Hermanos Ruiz",
+  "short_name": "Hermanos Ruiz",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

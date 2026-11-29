@@ -40,7 +40,11 @@
       text-decoration: none;
     }
 
-    button, input, textarea { font: inherit; }
+    button,
+    input,
+    textarea {
+      font: inherit;
+    }
 
     img {
       display: block;
@@ -97,7 +101,6 @@
       box-shadow: 0 10px 24px rgba(242, 123, 53, .28);
     }
 
-    /* Mantiene visible el texto de los botones de llamada en todos sus estados */
     a.boton-llamada,
     a.boton-llamada:link,
     a.boton-llamada:visited,
@@ -144,7 +147,6 @@
       background: rgba(255,255,255,.12);
     }
 
-    /* Navegación */
     .barra-superior {
       background: var(--azul);
       color: #dce5eb;
@@ -216,7 +218,6 @@
 
     .enlaces-nav .boton { color: var(--blanco); }
 
-    /* Portada */
     .portada {
       position: relative;
       overflow: hidden;
@@ -285,7 +286,6 @@
       gap: 12px;
     }
 
-    /* Imagen de portada */
     .imagen-taller {
       position: relative;
       min-height: 350px;
@@ -336,7 +336,6 @@
       font-size: .88rem;
     }
 
-    /* Servicios */
     section { padding: 82px 0; }
 
     .servicios { background: var(--gris-claro); }
@@ -386,7 +385,6 @@
       font-size: .94rem;
     }
 
-    /* Ventajas */
     .ventajas {
       display: grid;
       grid-template-columns: .9fr 1.1fr;
@@ -452,7 +450,6 @@
       font-size: .93rem;
     }
 
-    /* Opiniones */
     .opiniones { background: var(--gris-claro); }
 
     .rejilla-opiniones {
@@ -509,7 +506,6 @@
       font-size: .8rem;
     }
 
-    /* Horario y contacto */
     .contacto {
       background: var(--azul);
       color: var(--blanco);
@@ -542,7 +538,10 @@
       font-size: 1rem;
     }
 
-    .dato p, .dato a { color: #e0e8ed; }
+    .dato p,
+    .dato a {
+      color: #e0e8ed;
+    }
 
     .formulario {
       padding: 28px;
@@ -605,7 +604,6 @@
       text-align: center;
     }
 
-    /* Pie */
     footer {
       padding: 27px 0;
       background: #0b1c29;
@@ -719,7 +717,9 @@
     }
 
     @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
+      *,
+      *::before,
+      *::after {
         scroll-behavior: auto !important;
         transition: none !important;
       }
@@ -772,16 +772,22 @@
             <a class="boton boton-llamada" href="tel:+34600123456">
               <span>Llamar ahora</span>
             </a>
-            <a class="boton boton-secundario"
-               href="https://wa.me/34600123456?text=Hola%2C%20quiero%20pedir%20cita%20para%20mi%20coche"
-               target="_blank" rel="noopener noreferrer">
+            <a
+              class="boton boton-secundario"
+              href="https://wa.me/34600123456?text=Hola%2C%20quiero%20pedir%20cita%20para%20mi%20coche"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               Pedir cita por WhatsApp
             </a>
           </div>
         </div>
 
         <div class="imagen-taller">
-          <img src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/5aa7c0c72ff5fea064af80ea88eac6e7c30b38d6/corso-di-meccanico.jpg" alt="Mecánico revisando el motor de un coche con una linterna">
+          <img
+            src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/5aa7c0c72ff5fea064af80ea88eac6e7c30b38d6/corso-di-meccanico.jpg"
+            alt="Mecánico revisando el motor de un coche con una linterna"
+          >
           <div class="cartel-taller">
             <strong>Estamos aquí para ayudarte</strong>
             <span>Revisamos cada detalle de tu vehículo.</span>
@@ -802,7 +808,11 @@
         <div class="rejilla-servicios">
           <article class="tarjeta-servicio">
             <div class="foto-servicio">
-              <img src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/5aa7c0c72ff5fea064af80ea88eac6e7c30b38d6/cambio-aceite-filtro.jpg" alt="Cambio de aceite del motor" loading="lazy">
+              <img
+                src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/5aa7c0c72ff5fea064af80ea88eac6e7c30b38d6/cambio-aceite-filtro.jpg"
+                alt="Cambio de aceite del motor"
+                loading="lazy"
+              >
             </div>
             <h3>Cambio de aceite</h3>
             <p>Mantenimiento esencial para proteger el motor y alargar su vida.</p>
@@ -810,7 +820,11 @@
 
           <article class="tarjeta-servicio">
             <div class="foto-servicio">
-              <img src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/5aa7c0c72ff5fea064af80ea88eac6e7c30b38d6/mantenimiento-frenos.jpg" alt="Mecánico revisando un disco de freno" loading="lazy">
+              <img
+                src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/5aa7c0c72ff5fea064af80ea88eac6e7c30b38d6/mantenimiento-frenos.jpg"
+                alt="Mecánico revisando un disco de freno"
+                loading="lazy"
+              >
             </div>
             <h3>Frenos</h3>
             <p>Revisión y reparación para que conduzcas con seguridad.</p>
@@ -818,7 +832,11 @@
 
           <article class="tarjeta-servicio">
             <div class="foto-servicio">
-              <img src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/5aa7c0c72ff5fea064af80ea88eac6e7c30b38d6/Taller-de-neumaticos-Valencia-con-experiencia-y-profesional.jpg" alt="Mecánico montando un neumático" loading="lazy">
+              <img
+                src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/5aa7c0c72ff5fea064af80ea88eac6e7c30b38d6/Taller-de-neumaticos-Valencia-con-experiencia-y-profesional.jpg"
+                alt="Mecánico montando un neumático"
+                loading="lazy"
+              >
             </div>
             <h3>Neumáticos</h3>
             <p>Comprobamos el desgaste y te ayudamos a elegir los adecuados.</p>
@@ -826,7 +844,11 @@
 
           <article class="tarjeta-servicio">
             <div class="foto-servicio">
-              <img src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/5aa7c0c72ff5fea064af80ea88eac6e7c30b38d6/DSC3077.jpg" alt="Mecánico revisando los bajos de un coche elevado" loading="lazy">
+              <img
+                src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/5aa7c0c72ff5fea064af80ea88eac6e7c30b38d6/DSC3077.jpg"
+                alt="Mecánico revisando los bajos de un coche elevado"
+                loading="lazy"
+              >
             </div>
             <h3>Preparación para ITV</h3>
             <p>Revisamos los puntos principales antes de tu inspección.</p>
@@ -834,7 +856,11 @@
 
           <article class="tarjeta-servicio">
             <div class="foto-servicio">
-              <img src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/5aa7c0c72ff5fea064af80ea88eac6e7c30b38d6/recarga_ac-929d9ee521e1c8361defa5527d189902ab0e826f477d8dde6d03615210b7d8cd.png" alt="Mecánico con máquina de aire acondicionado" loading="lazy">
+              <img
+                src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/5aa7c0c72ff5fea064af80ea88eac6e7c30b38d6/recarga_ac-929d9ee521e1c8361defa5527d189902ab0e826f477d8dde6d03615210b7d8cd.png"
+                alt="Mecánico con máquina de aire acondicionado"
+                loading="lazy"
+              >
             </div>
             <h3>Aire acondicionado</h3>
             <p>Revisión del sistema para que viajes cómodo todo el año.</p>
@@ -842,7 +868,11 @@
 
           <article class="tarjeta-servicio">
             <div class="foto-servicio">
-              <img src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/20fa2fbd1a7987a31089c31abb343ac0d7819b9e/iStock-484184278.jpg" alt="Equipo de diagnosis para detectar fallos del vehículo" loading="lazy">
+              <img
+                src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/20fa2fbd1a7987a31089c31abb343ac0d7819b9e/iStock-484184278.jpg"
+                alt="Equipo de diagnosis para detectar fallos del vehículo"
+                loading="lazy"
+              >
             </div>
             <h3>Diagnosis</h3>
             <p>Identificamos avisos y posibles fallos con equipo de diagnosis.</p>
@@ -862,7 +892,11 @@
           </p>
 
           <div class="foto-ventajas">
-            <img src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/5aa7c0c72ff5fea064af80ea88eac6e7c30b38d6/SEAT-Leon-Portada-1024x614.jpg" alt="Coche gris circulando por la ciudad" loading="lazy">
+            <img
+              src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/5aa7c0c72ff5fea064af80ea88eac6e7c30b38d6/SEAT-Leon-Portada-1024x614.jpg"
+              alt="Coche gris circulando por la ciudad"
+              loading="lazy"
+            >
           </div>
         </div>
 
@@ -898,7 +932,9 @@
       <div class="contenedor">
         <span class="etiqueta">La opinión de nuestros clientes</span>
         <h2 class="titulo-seccion">Un trato que se nota</h2>
-        <p class="intro-seccion">Ejemplos de opiniones para mostrar el estilo de esta sección.</p>
+        <p class="intro-seccion">
+          Ejemplos de opiniones para mostrar el estilo de esta sección.
+        </p>
 
         <div class="rejilla-opiniones">
           <article class="tarjeta-opinion">
@@ -971,35 +1007,77 @@
             </div>
           </div>
 
-          <form class="formulario" action="#" method="post">
+          <form
+            class="formulario"
+            action="https://formsubmit.co/mariosotortiz@gmail.com"
+            method="POST"
+          >
+            <input type="hidden" name="_subject" value="Nueva consulta — Taller Hermanos Ruiz">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
             <h3>Cuéntanos qué necesitas</h3>
             <p>Déjanos tus datos y nos pondremos en contacto contigo.</p>
 
             <div class="campos">
               <div class="campo">
                 <label for="nombre">Nombre</label>
-                <input id="nombre" name="nombre" type="text" autocomplete="name" required>
+                <input
+                  id="nombre"
+                  name="nombre"
+                  type="text"
+                  autocomplete="name"
+                  required
+                >
               </div>
 
               <div class="campo">
                 <label for="telefono">Teléfono</label>
-                <input id="telefono" name="telefono" type="tel" autocomplete="tel" required>
+                <input
+                  id="telefono"
+                  name="telefono"
+                  type="tel"
+                  autocomplete="tel"
+                  required
+                >
+              </div>
+
+              <div class="campo campo-completo">
+                <label for="email">Correo electrónico</label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  required
+                >
               </div>
 
               <div class="campo campo-completo">
                 <label for="coche">Modelo del coche</label>
-                <input id="coche" name="coche" type="text" placeholder="Ej.: Seat León">
+                <input
+                  id="coche"
+                  name="coche"
+                  type="text"
+                  placeholder="Ej.: Seat León"
+                >
               </div>
 
               <div class="campo campo-completo">
                 <label for="mensaje">Mensaje</label>
-                <textarea id="mensaje" name="mensaje" placeholder="¿En qué podemos ayudarte?" required></textarea>
+                <textarea
+                  id="mensaje"
+                  name="mensaje"
+                  placeholder="¿En qué podemos ayudarte?"
+                  required
+                ></textarea>
               </div>
             </div>
 
             <button class="boton" type="submit">Enviar consulta</button>
             <p class="nota-formulario">
-              Formulario de ejemplo: conéctalo a un servicio de envío para recibir mensajes.
+              Usaremos tus datos únicamente para responder a tu consulta.
             </p>
           </form>
         </div>
@@ -1016,7 +1094,7 @@
         · Av. de Andalucía, 24
         · <a
             class="enlace-maps"
-            href="https://www.google.com/maps/search/?api=1&query=Madrid+Centro"
+            href="https://www.google.com/maps/search/?api=1&query=Av.%20de%20Andaluc%C3%ADa%2C%2024%2C%2041007%20Sevilla"
             target="_blank"
             rel="noopener noreferrer"
           >Pincha aquí para ver la ubicación</a>

@@ -4,7 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Taller Hermanos Ruiz en Sevilla. Mantenimiento, reparación y diagnosis para tu coche.">
+  <meta name="theme-color" content="#102536">
   <title>Taller Hermanos Ruiz | Tu coche en buenas manos</title>
+
+  <link rel="icon" type="image/png" sizes="192x192" href="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/e142b4b954627bdf9f04e87027ac6157e6f292bb/file_00000000d49881f4b86f6cf752436bb6.png">
+  <link rel="shortcut icon" type="image/png" href="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/e142b4b954627bdf9f04e87027ac6157e6f292bb/file_00000000d49881f4b86f6cf752436bb6.png">
+  <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/e142b4b954627bdf9f04e87027ac6157e6f292bb/file_00000000d49881f4b86f6cf752436bb6.png">
 
   <style>
     :root {
@@ -96,7 +101,6 @@
       box-shadow: 0 10px 24px rgba(242, 123, 53, .28);
     }
 
-    /* Conserva visible el texto de los enlaces telefónicos en todos sus estados */
     a.boton-llamada,
     a.boton-llamada:link,
     a.boton-llamada:visited,
@@ -205,7 +209,6 @@
     .enlaces-nav a:hover { color: var(--naranja-oscuro); }
     .enlaces-nav .boton { color: var(--blanco); }
 
-    /* Evita que el color hover de la navegación oculte el texto de "Llámanos" */
     .enlaces-nav a.boton-llamada:hover,
     .enlaces-nav a.boton-llamada:focus,
     .enlaces-nav a.boton-llamada:active {
@@ -705,7 +708,6 @@
       }
     }
 
-    /* Evita que el estado de toque deje el texto oculto en móviles */
     @media (hover: none) {
       a.boton-llamada:hover,
       a.boton-llamada:active {
@@ -746,7 +748,7 @@
       <a class="marca" href="#inicio" aria-label="Taller Hermanos Ruiz, inicio">
         <img
           class="marca-icono"
-          src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/5a5dd454fd6e8e4a9568708d37cd10f8aceb849c/file_0000000030c08210a40ca4fd1ebf380e.png"
+          src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/e142b4b954627bdf9f04e87027ac6157e6f292bb/file_00000000d49881f4b86f6cf752436bb6.png"
           alt="Logo Taller Hermanos Ruiz"
         >
         <span>Taller Hermanos Ruiz<small>Mecánica de confianza</small></span>
@@ -992,45 +994,22 @@
             <div class="campos">
               <div class="campo">
                 <label for="nombre">Nombre</label>
-                <input
-                  id="nombre"
-                  name="nombre"
-                  type="text"
-                  autocomplete="name"
-                  required
-                >
+                <input id="nombre" name="nombre" type="text" autocomplete="name" required>
               </div>
 
               <div class="campo">
                 <label for="telefono">Teléfono</label>
-                <input
-                  id="telefono"
-                  name="telefono"
-                  type="tel"
-                  autocomplete="tel"
-                  required
-                >
+                <input id="telefono" name="telefono" type="tel" autocomplete="tel" required>
               </div>
 
               <div class="campo campo-completo">
                 <label for="email">Correo electrónico</label>
-                <input
-                  id="email"
-                  name="email"
-                  type="email"
-                  autocomplete="email"
-                  required
-                >
+                <input id="email" name="email" type="email" autocomplete="email" required>
               </div>
 
               <div class="campo campo-completo">
                 <label for="coche">Modelo del coche</label>
-                <input
-                  id="coche"
-                  name="coche"
-                  type="text"
-                  placeholder="Ej.: Seat León"
-                >
+                <input id="coche" name="coche" type="text" placeholder="Ej.: Seat León">
               </div>
 
               <div class="campo campo-completo">

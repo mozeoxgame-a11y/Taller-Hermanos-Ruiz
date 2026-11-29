@@ -96,22 +96,12 @@
       box-shadow: 0 10px 24px rgba(242, 123, 53, .28);
     }
 
-    a.boton-llamada,
-    a.boton-llamada:link,
-    a.boton-llamada:visited,
-    a.boton-llamada:hover,
-    a.boton-llamada:focus,
-    a.boton-llamada:active {
-      color: #fff !important;
-      -webkit-text-fill-color: #fff;
-      text-decoration: none;
-      opacity: 1 !important;
-      visibility: visible !important;
-    }
-
-    a.boton-llamada span {
-      color: #fff !important;
-      -webkit-text-fill-color: #fff;
+    .boton:focus-visible,
+    a:focus-visible,
+    input:focus-visible,
+    textarea:focus-visible {
+      outline: 3px solid #ffb184;
+      outline-offset: 3px;
     }
 
     .boton-secundario {
@@ -120,14 +110,8 @@
       color: var(--blanco);
     }
 
-    .boton-secundario:hover { background: rgba(255,255,255,.12); }
-
-    .boton:focus-visible,
-    a:focus-visible,
-    input:focus-visible,
-    textarea:focus-visible {
-      outline: 3px solid #ffb184;
-      outline-offset: 3px;
+    .boton-secundario:hover {
+      background: rgba(255,255,255,.12);
     }
 
     .barra-superior {
@@ -279,7 +263,6 @@
     .imagen-taller img {
       position: absolute;
       inset: 0;
-      z-index: 0;
       width: 100%;
       height: 100%;
       object-fit: cover;
@@ -572,6 +555,11 @@
 
     .formulario .boton { width: 100%; }
 
+    .boton:disabled {
+      cursor: wait;
+      opacity: .7;
+    }
+
     .nota-formulario {
       margin-top: 11px;
       color: var(--gris);
@@ -778,11 +766,7 @@
         <div class="rejilla-servicios">
           <article class="tarjeta-servicio">
             <div class="foto-servicio">
-              <img
-                src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/5aa7c0c72ff5fea064af80ea88eac6e7c30b38d6/cambio-aceite-filtro.jpg"
-                alt="Cambio de aceite del motor"
-                loading="lazy"
-              >
+              <img src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/5aa7c0c72ff5fea064af80ea88eac6e7c30b38d6/cambio-aceite-filtro.jpg" alt="Cambio de aceite del motor" loading="lazy">
             </div>
             <h3>Cambio de aceite</h3>
             <p>Mantenimiento esencial para proteger el motor y alargar su vida.</p>
@@ -790,11 +774,7 @@
 
           <article class="tarjeta-servicio">
             <div class="foto-servicio">
-              <img
-                src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/5aa7c0c72ff5fea064af80ea88eac6e7c30b38d6/mantenimiento-frenos.jpg"
-                alt="Mecánico revisando un disco de freno"
-                loading="lazy"
-              >
+              <img src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/5aa7c0c72ff5fea064af80ea88eac6e7c30b38d6/mantenimiento-frenos.jpg" alt="Mecánico revisando un disco de freno" loading="lazy">
             </div>
             <h3>Frenos</h3>
             <p>Revisión y reparación para que conduzcas con seguridad.</p>
@@ -802,11 +782,7 @@
 
           <article class="tarjeta-servicio">
             <div class="foto-servicio">
-              <img
-                src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/5aa7c0c72ff5fea064af80ea88eac6e7c30b38d6/Taller-de-neumaticos-Valencia-con-experiencia-y-profesional.jpg"
-                alt="Mecánico montando un neumático"
-                loading="lazy"
-              >
+              <img src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/5aa7c0c72ff5fea064af80ea88eac6e7c30b38d6/Taller-de-neumaticos-Valencia-con-experiencia-y-profesional.jpg" alt="Mecánico montando un neumático" loading="lazy">
             </div>
             <h3>Neumáticos</h3>
             <p>Comprobamos el desgaste y te ayudamos a elegir los adecuados.</p>
@@ -814,11 +790,7 @@
 
           <article class="tarjeta-servicio">
             <div class="foto-servicio">
-              <img
-                src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/5aa7c0c72ff5fea064af80ea88eac6e7c30b38d6/DSC3077.jpg"
-                alt="Mecánico revisando los bajos de un coche elevado"
-                loading="lazy"
-              >
+              <img src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/5aa7c0c72ff5fea064af80ea88eac6e7c30b38d6/DSC3077.jpg" alt="Mecánico revisando los bajos de un coche elevado" loading="lazy">
             </div>
             <h3>Preparación para ITV</h3>
             <p>Revisamos los puntos principales antes de tu inspección.</p>
@@ -826,11 +798,7 @@
 
           <article class="tarjeta-servicio">
             <div class="foto-servicio">
-              <img
-                src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/5aa7c0c72ff5fea064af80ea88eac6e7c30b38d6/recarga_ac-929d9ee521e1c8361defa5527d189902ab0e826f477d8dde6d03615210b7d8cd.png"
-                alt="Mecánico con máquina de aire acondicionado"
-                loading="lazy"
-              >
+              <img src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/5aa7c0c72ff5fea064af80ea88eac6e7c30b38d6/recarga_ac-929d9ee521e1c8361defa5527d189902ab0e826f477d8dde6d03615210b7d8cd.png" alt="Mecánico con máquina de aire acondicionado" loading="lazy">
             </div>
             <h3>Aire acondicionado</h3>
             <p>Revisión del sistema para que viajes cómodo todo el año.</p>
@@ -838,11 +806,7 @@
 
           <article class="tarjeta-servicio">
             <div class="foto-servicio">
-              <img
-                src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/20fa2fbd1a7987a31089c31abb343ac0d7819b9e/iStock-484184278.jpg"
-                alt="Equipo de diagnosis para detectar fallos del vehículo"
-                loading="lazy"
-              >
+              <img src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/20fa2fbd1a7987a31089c31abb343ac0d7819b9e/iStock-484184278.jpg" alt="Equipo de diagnosis para detectar fallos del vehículo" loading="lazy">
             </div>
             <h3>Diagnosis</h3>
             <p>Identificamos avisos y posibles fallos con equipo de diagnosis.</p>
@@ -862,11 +826,7 @@
           </p>
 
           <div class="foto-ventajas">
-            <img
-              src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/5aa7c0c72ff5fea064af80ea88eac6e7c30b38d6/SEAT-Leon-Portada-1024x614.jpg"
-              alt="Coche gris circulando por la ciudad"
-              loading="lazy"
-            >
+            <img src="https://raw.githubusercontent.com/mozeoxgame-a11y/Taller-Hermanos-Ruiz/5aa7c0c72ff5fea064af80ea88eac6e7c30b38d6/SEAT-Leon-Portada-1024x614.jpg" alt="Coche gris circulando por la ciudad" loading="lazy">
           </div>
         </div>
 
@@ -1037,8 +997,8 @@
             </div>
 
             <button class="boton" type="submit">Enviar consulta</button>
-            <p class="nota-formulario">
-              Se abrirá Gmail con tu consulta preparada para que puedas enviarla.
+            <p class="nota-formulario" id="estado-formulario">
+              Usaremos tus datos únicamente para responder a tu consulta.
             </p>
           </form>
         </div>
@@ -1068,42 +1028,53 @@
     </div>
   </footer>
 
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
   <script>
-    document
-      .getElementById("formulario-contacto")
-      .addEventListener("submit", function (evento) {
-        evento.preventDefault();
+    const EMAILJS_PUBLIC_KEY = "DvQ_cDYuygeyYNxSX";
+    const EMAILJS_SERVICE_ID = "service_3wahpfj";
+    const EMAILJS_TEMPLATE_ID = "template_gpkwyhb";
 
-        const datos = new FormData(this);
+    emailjs.init({
+      publicKey: EMAILJS_PUBLIC_KEY
+    });
 
-        const nombre = datos.get("nombre");
-        const telefono = datos.get("telefono");
-        const email = datos.get("email");
-        const coche = datos.get("coche") || "No indicado";
-        const mensaje = datos.get("mensaje");
+    const formulario = document.getElementById("formulario-contacto");
+    const estado = document.getElementById("estado-formulario");
 
-        const asunto = "Nueva consulta - Taller Hermanos Ruiz";
-        const cuerpo = [
-          "Nueva consulta desde la pagina web:",
-          "",
-          "Nombre: " + nombre,
-          "Telefono: " + telefono,
-          "Correo del cliente: " + email,
-          "Modelo del coche: " + coche,
-          "",
-          "Mensaje:",
-          mensaje
-        ].join("\n");
+    formulario.addEventListener("submit", async function (evento) {
+      evento.preventDefault();
 
-        const url = new URL("https://mail.google.com/mail/");
-        url.searchParams.set("view", "cm");
-        url.searchParams.set("fs", "1");
-        url.searchParams.set("to", "mariosotortiz@gmail.com");
-        url.searchParams.set("su", asunto);
-        url.searchParams.set("body", cuerpo);
+      const boton = this.querySelector('button[type="submit"]');
+      boton.disabled = true;
+      boton.textContent = "Enviando...";
+      estado.textContent = "Enviando tu consulta...";
 
-        window.location.href = url.toString();
-      });
+      try {
+        await emailjs.send(
+          EMAILJS_SERVICE_ID,
+          EMAILJS_TEMPLATE_ID,
+          {
+            to_email: "mozeox.game@gmail.com",
+            nombre: document.getElementById("nombre").value,
+            telefono: document.getElementById("telefono").value,
+            email: document.getElementById("email").value,
+            coche: document.getElementById("coche").value || "No indicado",
+            mensaje: document.getElementById("mensaje").value
+          }
+        );
+
+        this.reset();
+        estado.textContent = "Consulta enviada correctamente.";
+      } catch (error) {
+        console.error("Error al enviar el formulario:", error);
+        estado.textContent =
+          "No se pudo enviar la consulta. Inténtalo de nuevo.";
+      } finally {
+        boton.disabled = false;
+        boton.textContent = "Enviar consulta";
+      }
+    });
   </script>
 </body>
 </html>

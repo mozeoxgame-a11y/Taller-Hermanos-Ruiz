@@ -124,7 +124,6 @@
       visibility: visible !important;
     }
 
-    /* WhatsApp azul oscuro, igual que el azul principal de la web */
     .boton-whatsapp,
     .boton-whatsapp:link,
     .boton-whatsapp:visited {
@@ -1066,27 +1065,53 @@
     const EMAILJS_SERVICE_ID = "service_3wahpfj";
     const EMAILJS_TEMPLATE_ID = "template_gpkwyhb";
 
-    emailjs.init({
-      publicKey: EMAILJS_PUBLIC_KEY
-    });
-
     const formulario = document.getElementById("formulario-contacto");
     const estado = document.getElementById("estado-formulario");
 
-   zeox.game@gmail.com",
-            nombre: document.getElementById("nombre").value,
-            telefono: document.getElementById("telefono").value,
-            email: document.getElementById("email").value,
-            coche: document.getElementById("coche").value || "No indicado",
-            mensaje: document.getElementById("mensaje").value
+    /*
+      El controlador se registra aunque la biblioteca externa no cargue.
+      Así se evita que el navegador envíe el formulario de forma normal
+      y recargue la página.
+    */
+    formulario.addEventListener("submit", async function (evento) {
+      evento.preventDefault();
+
+      const boton = formulario.querySelector('button[type="submit"]');
+
+      if (!window.emailjs) {
+        estado.textContent =
+          "No se pudo cargar el servicio de correo. Recarga la página e inténtalo de nuevo.";
+        return;
+      }
+
+      boton.disabled = true;
+      boton.textContent = "Enviando...";
+      estado.textContent = "Enviando tu consulta...";
+
+      try {
+        emailjs.init({
+          publicKey: EMAILJS_PUBLIC_KEY
+        });
+
+        await emailjs.send(
+          EMAILJS_SERVICE_ID,
+          EMAILJS_TEMPLATE_ID,
+          {
+            to_email: "mozeox.game@gmail.com",
+            nombre: document.getElementById("nombre").value.trim(),
+            telefono: document.getElementById("telefono").value.trim(),
+            email: document.getElementById("email").value.trim(),
+            coche: document.getElementById("coche").value.trim() || "No indicado",
+            mensaje: document.getElementById("mensaje").value.trim()
           }
         );
 
-        this.reset();
+        formulario.reset();
         estado.textContent = "Consulta enviada correctamente.";
       } catch (error) {
-        console.error("Error al enviar el formulario:", error);
-        estado.textContent = "No se pudo enviar la consulta. Inténtalo de nuevo.";
+        console.error("Error de EmailJS al enviar la consulta:", error);
+        estado.textContent =
+          "No se pudo enviar la consulta. Inténtalo de nuevo más tarde.";
       } finally {
         boton.disabled = false;
         boton.textContent = "Enviar consulta";

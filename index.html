@@ -605,6 +605,16 @@
 
     .redes a:hover { color: #ff9a5c; }
 
+    .enlace-maps {
+      color: #78bfff;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .enlace-maps:hover {
+      color: #b8dfff;
+    }
+
     @media (max-width: 820px) {
       .nav-interior { gap: 12px; }
       .enlaces-nav { gap: 8px; }
@@ -1020,6 +1030,12 @@
       <span>
         <a href="tel:+34600123456">+34 600 123 456</a>
         · Av. de Andalucía, 24
+        · <a
+            class="enlace-maps"
+            href="https://www.google.com/maps/search/?api=1&amp;query=Sevilla%2C%20Espa%C3%B1a"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Pincha aquí para ver la ubicación</a>
       </span>
 
       <div class="redes" aria-label="Redes sociales">
